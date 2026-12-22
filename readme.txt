@@ -115,6 +115,7 @@ Integrating online payments with Duitku is very easy, web integration using our 
 - Update script for E-Wallet LinkAja and Shopeepay App, to only show in mobile device in checkout page and block checkout page
 - Fix Return Url
 - Security Upgrade signature hashing algorithm from SHA256/MD5 to HMAC-SHA256
+- Patch Supported Node to 24.22.3
 
 = 2.11.14 Jan 01, 2026 =
 - Add new payment Tokopedia Card Payment
