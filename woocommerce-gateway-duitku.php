@@ -1,7 +1,7 @@
 <?php
 /*
 Plugin Name: Duitku Payment Gateway
-Description: Duitku Payment Gateway API V2: 2.11.15
+Description: Accept seamless online payments in your WooCommerce store with Duitku. Supports Virtual Accounts (BCA, Mandiri, BNI, BRI, Permata, etc.), QRIS, E-Wallets (OVO, DANA, ShopeePay, LinkAja), Credit Cards, Retail Outlets (Indomaret, PosPay), and PayLater options via Duitku API V2.
 Version: 2.11.15
 
 Author: Duitku
@@ -121,6 +121,7 @@ improvement 2.11.14 to 2.11.15
 - Fix Return Url
 - Update script for E-Wallet LinkAja and Shopeepay App, to only show in mobile device in checkout page and block checkout page
 - Improve Request, Callback, and validation 
+- Patch Supported Node to 24.22.3
 
  */
 
